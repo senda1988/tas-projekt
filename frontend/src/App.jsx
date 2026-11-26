@@ -255,7 +255,7 @@ function App() {
           </div>
 
           <div className="warum-sat-bild">
-            <img src="/warum-sat.png" alt="Buchhaltung und Controlling" />
+            <img src="/controlling-homepage.jpg" alt="Buchhaltung und Controlling" />
           </div>
 
         </div>

@@ -20,7 +20,7 @@
   align-items: center;
   gap: 30px;
   padding: 0 8%;
-  font-size: 13px;
+  font-size: 17px;
 }
 
 .top-bar a {
@@ -68,7 +68,7 @@
 .nav-links a {
   text-decoration: none;
   color: #263b42;
-  font-size: 14px;
+  font-size: 17px;
   transition: color 0.3s;
 }
 
@@ -109,7 +109,7 @@
   color: white;
   text-decoration: none;
   padding: 14px 22px;
-  font-size: 13px;
+  font-size: 17px;
   transition: 0.3s;
 }
 
@@ -270,7 +270,7 @@
 
 .about-description {
   color: #666666;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.9;
 
   margin-bottom: 30px;
@@ -524,7 +524,7 @@
 
 .service-content p {
   color: #666666;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
   margin-bottom: 25px;
 }
@@ -636,7 +636,7 @@
 }
 
 .warum-sat-description {
-  font-size: 20px;
+  font-size: 17px;
   line-height: 1.5;
   color: #555555;
   font-weight: 300;
